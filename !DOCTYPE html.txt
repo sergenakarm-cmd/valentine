@@ -1,0 +1,33 @@
+!DOCTYPE html
+html
+head
+titleFür Elisa 💖title
+style
+body {
+  background#fff0f5;
+  text-aligncenter;
+  font-familyArial;
+  padding-top100px;
+}
+button {
+  padding15px 30px;
+  font-size20px;
+  bordernone;
+  border-radius10px;
+  cursorpointer;
+}
+.yes { background#e55451; colorwhite; }
+.no { backgroundgray; colorwhite; margin-left20px; }
+style
+head
+
+body
+
+h1 style=color#e55451;Elisa, willst du mein Valentine sein 💖h1
+pDu bist meine beste Entscheidung und mein schönstes Abenteuer.p
+
+button class=yes onclick=alert('YESSS 😍 Ich liebe dich!')JA 😍button
+button class=no onclick=alert('Diese Antwort gilt nicht 😏')NEIN 🙃button
+
+body
+html
